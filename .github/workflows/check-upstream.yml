@@ -23,19 +23,10 @@ jobs:
           echo "digest=$DIGEST" >> $GITHUB_OUTPUT
           echo "9Router: $DIGEST"
 
-      - name: "🎩 Check Headroom"
-        id: headroom
-        run: |
-          docker pull ghcr.io/chopratejas/headroom:latest
-          DIGEST=$(docker inspect --format='{{index .RepoDigests 0}}' ghcr.io/chopratejas/headroom:latest | cut -d'@' -f2)
-          echo "digest=$DIGEST" >> $GITHUB_OUTPUT
-          echo "Headroom: $DIGEST"
-
       - name: "⚖️ Compare"
         run: |
           mkdir -p .upstream
           echo "${{ steps.router.outputs.digest }}" > .upstream/9router.digest
-          echo "${{ steps.headroom.outputs.digest }}" > .upstream/headroom.digest
           echo "--- git status ---"
           git status --porcelain
           echo "--- diff ---"

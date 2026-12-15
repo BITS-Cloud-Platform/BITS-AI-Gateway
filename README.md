@@ -14,7 +14,6 @@
     <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
     <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
     <img src="https://img.shields.io/badge/SearXNG-FFB000?style=flat&logo=search&logoColor=white" alt="SearXNG" />
-    <img src="https://img.shields.io/badge/Observability-111827?style=flat" alt="Observability" />
     <img src="https://img.shields.io/badge/license-MIT-green?style=flat" alt="MIT License" />
   </p>
 </div>
@@ -28,7 +27,6 @@
 | **Single Entry Point** | One endpoint for AI service traffic |
 | **Access Control** | API key and JWT-based protection |
 | **Health Checks** | Built-in service health monitoring |
-| **Optional Observability** | Headroom sidecar for metrics |
 | **Private Search Support** | Optional SearXNG integration |
 | **Docker Deployment** | Runs with Docker Compose |
 
@@ -40,7 +38,6 @@
 | **Language** | TypeScript |
 | **Deployment** | Docker, Docker Compose |
 | **Security** | JWT, API key secret, secure cookies |
-| **Monitoring** | Headroom sidecar |
 | **Search** | SearXNG |
 
 ---
@@ -123,7 +120,6 @@ All configuration lives in `.env`.
 | `OBSERVABILITY_ENABLED` | `true` | Enable monitoring sidecar |
 | `AUTH_COOKIE_SECURE` | `true` | Set Secure cookie flag |
 | `REQUIRE_API_KEY` | `true` | Require API key on requests |
-| `HEADROOM_URL` | `http://headroom:8787` | Headroom service URL |
 | `SEARXNG_URL` | `http://searxng:8080/search` | SearXNG endpoint |
 
 ---
